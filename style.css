@@ -1,0 +1,63 @@
+:root {
+  --blue: #4A7BF7;
+  --deep: #3056C9;
+  --deepd: #6E95F9;
+  --canvas: #0A1224;
+  --card: #121C33;
+  --raised: #1A2540;
+  --callout-bg: #18254A;
+  --ink: #FFFFFF;
+  --body: #B0B8C9;
+  --sec: #9CA3B5;
+  --bs: #1F2A44;
+  --teal: #2ECC9B;
+  --pink: #F59EC9;
+  --purple: #8E6BE6;
+  --slate: #6B7489;
+  --slidev-theme-primary: var(--blue);
+}
+
+html, .slidev-page {
+  background: var(--canvas) !important;
+  color: var(--ink);
+}
+
+.slidev-layout h1 { color: var(--blue); font-weight: 800; }
+.slidev-layout h2 { color: var(--blue); font-weight: 800; }
+.slidev-layout p, .slidev-layout li { color: var(--body); }
+.slidev-layout strong { color: var(--ink); }
+.slidev-layout a { color: var(--deepd); }
+.slidev-layout table th { color: var(--blue); border-color: var(--bs); }
+.slidev-layout table td { border-color: var(--bs); color: var(--body); }
+.slidev-layout hr { border-color: var(--bs); }
+
+.kicker { font-size: 15px; color: var(--body); max-width: 72ch; }
+.csk { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--deepd); }
+
+.card { background: var(--card); border-radius: 12px; padding: 22px; }
+.card.callout { background: var(--callout-bg); }
+.card-title { font-size: 16px; font-weight: 700; margin: 0 0 6px; color: var(--ink); }
+.card-body { font-size: 14px; color: var(--body); line-height: 1.5; margin: 0; }
+
+.topbar { position: relative; padding-top: 28px; }
+.topbar::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 6px;
+  border-radius: 12px 12px 0 0; background: var(--blue);
+}
+
+.stat { font-size: 40px; font-weight: 800; line-height: 1; color: var(--ink); }
+.stat.focal { color: var(--blue); }
+.stat-label { font-size: 14px; font-weight: 700; margin-top: 9px; color: var(--ink); }
+.stat-cap { font-size: 13px; color: var(--body); margin-top: 4px; }
+
+.seal { font-weight: 700; color: var(--blue); }
+.seal .br { font-weight: 400; }
+.watermark { position: absolute; top: 20px; right: 40px; font-size: 13px; font-weight: 500; color: var(--slate); letter-spacing: .02em; }
+
+.tl, .tl li { list-style: none !important; }
+.tl { margin: 0; padding: 0; position: relative; max-width: 640px; }
+.tl li { position: relative; padding: 0 0 22px 34px; }
+.tl li::marker { content: ''; }
+.tl .node { position: absolute; left: 0; top: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--blue); }
+.tl h4 { font-size: 16px; font-weight: 700; margin: 0 0 4px; color: var(--ink); }
+.tl p { font-size: 13.5px; color: var(--body); margin: 0; line-height: 1.5; }
